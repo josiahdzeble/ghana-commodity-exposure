@@ -74,4 +74,4 @@ Outputs: `outputs/export_mix.csv`, `outputs/price_vs_volume.csv`, `outputs/expor
 - Link export earnings to the cedi and the Bank of Ghana's reserves.
 
 ---
-Author: Josiah Dzeble. Built with Python (pandas, matplotlib), with help from an AI coding assistant; all results were checked against the World Bank sources.
+Author: Josiah Dzeble. Built with Python (pandas, matplotlib); all results were checked against the World Bank sources.
