@@ -1,0 +1,7 @@
+check,result,status
+"Years with the export mix missing (skipped, not filled in)",2020,PASS
+Remainder (gold) share is never negative,min 26.7%,PASS
+Price index vs actual change in total exports,"correlation 0.65, R-squared 0.42, 19 years",PASS
+"Price index vs World Bank terms of trade (export side only, so partial)","correlation 0.78, 18 years",PASS
+Remainder behaves like gold: its value tracks the gold price,"correlation 0.55, 18 years",PASS
+Pink Sheet prices run to,2025M12,PASS
