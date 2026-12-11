@@ -73,4 +73,5 @@ Outputs: `outputs/export_mix.csv`, `outputs/price_vs_volume.csv`, `outputs/expor
 - Add cocoa production data from COCOBOD to separate lower output from forward pricing.
 - Link export earnings to the cedi and the Bank of Ghana's reserves.
 
-*Josiah Kwaku Eyram Dzeble. I designed the questions and checked the results; I used an AI coding assistant to help write the code.*
+---
+Author: Josiah Dzeble. Built with Python (pandas, matplotlib), with help from an AI coding assistant; all results were checked against the World Bank sources.
